@@ -1,0 +1,30 @@
+{
+  "_comment": "SINGLE-SWARM ATTACK — 9 attackers in one loose band at ~135m from PA, spread perpendicular to the 45-deg attack direction. When they hit the defender barrier they split left/right. DBSCAN (eps=10m, fired at max_sep>32m) detects 2 clusters. DEFENDERS BEHIND PA — 12 defenders scattered 12-32m behind PA.",
+  "positions": {
+    "attackers": [
+      [ 88.0, 104.0],
+      [ 91.0, 101.0],
+      [ 94.0,  98.0],
+      [ 97.0,  95.0],
+      [100.0,  92.0],
+      [103.0,  89.0],
+      [106.0,  86.0],
+      [ 95.0, 100.0],
+      [ 99.0,  96.0]
+    ],
+    "defenders": [
+      [-20.0, -20.0],
+      [-25.0, -15.0],
+      [-15.0, -25.0],
+      [-30.0, -22.0],
+      [-22.0, -30.0],
+      [-18.0, -12.0],
+      [-12.0, -18.0],
+      [-28.0, -16.0],
+      [-16.0, -28.0],
+      [-24.0, -26.0],
+      [-26.0, -24.0],
+      [-20.0, -32.0]
+    ]
+  }
+}
